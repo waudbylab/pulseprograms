@@ -1,4 +1,4 @@
-;@ schema_version: "0.0.3"
+;@ schema_version: "0.0.4"
 ;@ sequence_version: "0.1.7"
 ;@ title: 19F CEST
 ;@ description: |

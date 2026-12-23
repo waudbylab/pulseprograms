@@ -22,7 +22,7 @@ Quick link: [Submit a new sequence or report a problem](https://github.com/waudb
 All sequences must include embedded YAML metadata using `;@` comment prefix:
 
 ```bruker
-;@ schema_version: "0.0.3"
+;@ schema_version: "0.0.4"
 ;@ sequence_version: "1.0.0"
 ;@ title: Your Sequence Name
 ;@ authors: [Your Name <email@institution.edu>]

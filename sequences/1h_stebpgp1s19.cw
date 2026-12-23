@@ -1,4 +1,4 @@
-;@ schema_version: "0.0.3"
+;@ schema_version: "0.0.4"
 ;@ sequence_version: "2.0.2"
 ;@ title: 1H STE diffusion
 ;@ description: |

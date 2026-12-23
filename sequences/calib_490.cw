@@ -1,4 +1,4 @@
-;@ schema_version: "0.0.3"
+;@ schema_version: "0.0.4"
 ;@ sequence_version: "1.0.0"
 ;@ title: Pulse calibration (4 x 90)
 ;@ description: |
@@ -13,7 +13,7 @@
 ;@ status: beta
 ;@ experiment_type: [calibration, 1d]
 ;@ features: [4x90]
-;@ typical_nuclei: [[1H,19F]]
+;@ typical_nuclei: [1H]
 ;@ dimensions: [f1]
 ;@ acquisition_order: [f1]
 ;@ reference_pulse:

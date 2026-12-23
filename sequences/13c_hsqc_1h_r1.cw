@@ -1,4 +1,4 @@
-;@ schema_version: "0.0.3"
+;@ schema_version: "0.0.4"
 ;@ sequence_version: "0.1.0"
 ;@ title: 13C HSQC for 1H R1 relaxation
 ;@ description: |

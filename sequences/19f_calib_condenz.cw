@@ -1,4 +1,4 @@
-;@ schema_version: "0.0.3"
+;@ schema_version: "0.0.4"
 ;@ sequence_version: "0.1.2"
 ;@ title: CONDENZ 19F pulse calibration
 ;@ description: |

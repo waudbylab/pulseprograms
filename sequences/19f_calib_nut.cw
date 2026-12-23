@@ -1,4 +1,4 @@
-;@ schema_version: "0.0.3"
+;@ schema_version: "0.0.4"
 ;@ sequence_version: "1.0.0"
 ;@ title: Pulse nutation calibration
 ;@ description: |

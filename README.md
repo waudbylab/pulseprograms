@@ -26,7 +26,7 @@ This repository provides a platform for the NMR community to share pulse sequenc
 ### Example Sequence Structure
 
 ```bruker
-;@ schema_version: "0.0.3"
+;@ schema_version: "0.0.4"
 ;@ sequence_version: "1.1.0"
 ;@ title: SOFAST-HMQC
 ;@ experiment_type: [hmqc, 2d]

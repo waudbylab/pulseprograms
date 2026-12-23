@@ -1,4 +1,4 @@
-;@ schema_version: "0.0.3"
+;@ schema_version: "0.0.4"
 ;@ sequence_version: "0.2.5"
 ;@ title: 19F off-resonance R1rho relaxation dispersion
 ;@ description: |

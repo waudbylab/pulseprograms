@@ -35,7 +35,7 @@ Use `;@` as a special comment prefix for YAML metadata blocks within Bruker puls
 
 ### Core Metadata Fields
 ```yaml
-schema_version: "0.0.3"        # Required: annotation schema version (semantic)
+schema_version: "0.0.4"        # Required: annotation schema version (semantic)
 sequence_version: "1.1.0"      # Required: sequence version (semantic)
 title: SOFAST-HMQC             # Required: short human-readable title
 experiment_type: [hmqc, 2d]    # Required: list of keywords (controlled enum)

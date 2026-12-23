@@ -10,7 +10,7 @@ Two ways to contribute a pulse sequence:
 Embed YAML metadata at the top of your pulse program using the `;@` comment prefix:
 
 ```bruker
-;@ schema_version: "0.0.3"
+;@ schema_version: "0.0.4"
 ;@ sequence_version: "1.0.0"
 ;@ title: Your Sequence Name
 ;@ experiment_type: [hmqc, 2d]

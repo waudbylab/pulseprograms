@@ -111,7 +111,7 @@ Repository is in initial setup phase with only design documentation. No build sy
 Bruker pulse program files with embedded YAML metadata using `;@` comment syntax. Example:
 
 ```
-;@ schema_version: "0.0.3"
+;@ schema_version: "0.0.4"
 ;@ sequence_version: "1.1.0"
 ;@ title: SOFAST-HMQC
 ;@ experiment_type: [hmqc, 2d]

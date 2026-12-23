@@ -1,4 +1,4 @@
-;@ schema_version: "0.0.3"
+;@ schema_version: "0.0.4"
 ;@ sequence_version: "0.1.1"
 ;@ title: 19F R2 (CPMG)
 ;@ description: |
