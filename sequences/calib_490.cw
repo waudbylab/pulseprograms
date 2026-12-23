@@ -12,7 +12,7 @@
 ;@ repository: github.com/waudbylab/pulseprograms
 ;@ status: beta
 ;@ experiment_type: [calibration, 1d]
-;@ features: [490]
+;@ features: [4x90]
 ;@ typical_nuclei: [[1H,19F]]
 ;@ dimensions: [f1]
 ;@ acquisition_order: [f1]
